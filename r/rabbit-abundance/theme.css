@@ -1,0 +1,77 @@
+:root {
+  --background: #fefcfe;
+  --foreground: #0a0a0a;
+  --primary: #dea9df;
+  --primary-foreground: #0a0a0a;
+  --secondary: #fbf5fc;
+  --secondary-foreground: #0a0a0a;
+  --accent: #faf0fa;
+  --accent-foreground: #0a0a0a;
+  --card: #fdfafd;
+  --card-foreground: #0a0a0a;
+  --popover: #fdfafd;
+  --popover-foreground: #0a0a0a;
+  --muted: #fbf5fc;
+  --muted-foreground: #817c81;
+  --border: #dcd7dc;
+  --input: #dcd7dc;
+  --ring: #dea9df;
+  --destructive: #e5484d;
+  --destructive-foreground: #fafafa;
+  --chart-1: #dea9df;
+  --chart-2: #dfa9bc;
+  --chart-3: #dfbaa9;
+  --chart-4: #baa9df;
+  --chart-5: #a9bcdf;
+  --sidebar: #fcf8fc;
+  --sidebar-foreground: #0a0a0a;
+  --sidebar-primary: #dea9df;
+  --sidebar-primary-foreground: #0a0a0a;
+  --sidebar-accent: #faf0fa;
+  --sidebar-accent-foreground: #0a0a0a;
+  --sidebar-border: #dcd7dc;
+  --sidebar-ring: #dea9df;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+  --radius: 0rem;
+}
+
+.dark {
+  --background: #171417;
+  --foreground: #fafafa;
+  --primary: #dea9df;
+  --primary-foreground: #0a0a0a;
+  --secondary: #272027;
+  --secondary-foreground: #fafafa;
+  --accent: #332933;
+  --accent-foreground: #fafafa;
+  --card: #1d181d;
+  --card-foreground: #fafafa;
+  --popover: #1d181d;
+  --popover-foreground: #fafafa;
+  --muted: #272027;
+  --muted-foreground: #a197a2;
+  --border: #4b424b;
+  --input: #4b424b;
+  --ring: #dea9df;
+  --destructive: #e5484d;
+  --destructive-foreground: #fafafa;
+  --chart-1: #dea9df;
+  --chart-2: #dfa9bc;
+  --chart-3: #dfbaa9;
+  --chart-4: #baa9df;
+  --chart-5: #a9bcdf;
+  --sidebar: #211b21;
+  --sidebar-foreground: #fafafa;
+  --sidebar-primary: #dea9df;
+  --sidebar-primary-foreground: #0a0a0a;
+  --sidebar-accent: #332933;
+  --sidebar-accent-foreground: #fafafa;
+  --sidebar-border: #4b424b;
+  --sidebar-ring: #dea9df;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+  --radius: 0rem;
+}

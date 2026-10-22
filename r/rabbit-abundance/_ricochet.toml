@@ -1,0 +1,11 @@
+[content]
+id = "01M5G3JYVSDS07X9HXS3CFYCH7"
+name = "Build-a-Burrow"
+slug = "build-a-burrow"
+entrypoint = "app.R"
+access_type = "external"
+content_type = "shiny"
+
+[language]
+name = "r"
+packages = "renv.lock"
