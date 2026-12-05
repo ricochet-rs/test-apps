@@ -9,7 +9,7 @@ dependencies = [
   "lonboard>=0.17.0",
   "matplotlib>=3.11.2",
   "pyarrow>=23.0.1",
-  "shiny>=1.6.0",
+  "shiny>=1.9.0",
   "shinywidgets>=0.7.2",
   "tzdata>=2026.3",
 ]
