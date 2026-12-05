@@ -679,7 +679,7 @@ requires-dist = [
     { name = "altair", specifier = ">=6.3.0" },
     { name = "pandas", specifier = ">=3.1.2" },
     { name = "panel", specifier = ">=1.10.0" },
-    { name = "scikit-learn", specifier = ">=1.7.0" },
+    { name = "scikit-learn", specifier = ">=1.9.1" },
 ]
 
 [[package]]
