@@ -7,5 +7,5 @@ requires-python = ">=3.14"
 dependencies = [
     "palmerpenguins>=0.1.6",
     "plotnine>=0.15.9",
-    "shiny>=1.6.0",
+    "shiny>=1.9.0",
 ]
