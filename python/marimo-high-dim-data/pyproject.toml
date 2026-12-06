@@ -10,6 +10,6 @@ dependencies = [
     "matplotlib>=3.11.2",
     "pandas>=3.1.2",
     "polars>=1.39.3",
-    "scikit-learn>=1.8.0",
+    "scikit-learn>=1.9.1",
     "uvicorn>=0.41.0",
 ]
