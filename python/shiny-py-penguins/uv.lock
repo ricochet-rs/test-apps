@@ -911,7 +911,7 @@ dependencies = [
 requires-dist = [
     { name = "palmerpenguins", specifier = ">=0.1.6" },
     { name = "plotnine", specifier = ">=0.15.9" },
-    { name = "shiny", specifier = ">=1.6.0" },
+    { name = "shiny", specifier = ">=1.9.0" },
 ]
 
 [[package]]
