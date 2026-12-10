@@ -1,10 +1,12 @@
 [content]
-id = "01M49JAYVMQZWJ0YXC3GJK31QM"
+id = "01M4P883MMT650NF0M9R5GTFDF"
 name = "Survey"
 summary = "Run a resumable survey for the signed-in user."
+thumbnail = "thumbnail.png"
 entrypoint = "_server.yml"
 access_type = "external"
 content_type = "r-server"
+slug = "user-survey"
 
 [language]
 name = "r"

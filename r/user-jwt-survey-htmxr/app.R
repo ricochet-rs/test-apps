@@ -20,9 +20,17 @@ con <- dbConnect("persistent/survey.sqlite3", drv = SQLite())
 set_db_pragmas(con)
 create_tables(con)
 
-pubkey <- Sys.getenv("RICOCHET_URL", "http://localhost:6188") |>
-  read_ricochet_pubkey()
+ricochet_url <- Sys.getenv("RICOCHET_URL", "http://localhost:6188")
+pubkey <- read_ricochet_pubkey(ricochet_url)
 content_id <- Sys.getenv("RICOCHET_CONTENT_ID")
+
+app_path <- paste0("/app/", Sys.getenv("RICOCHET_CONTENT_SLUG", content_id))
+sign_in_url <- paste0(
+  ricochet_url,
+  app_path,
+  "/signin?next=",
+  URLencode(app_path, reserved = TRUE)
+)
 
 get_question <- function(question_id) {
   if (is.null(question_id) || !question_id %in% question_ids) {

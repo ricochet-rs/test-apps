@@ -50,23 +50,27 @@ get_survey <- function(request, response, query) {
     href = "./survey",
     end = tagList(
       bc_theme_switcher(),
-      bc_dropdown_menu(
-        align = "end",
-        trigger = tags$button(
-          type = "button",
-          class = "rounded-full",
-          `aria-label` = "Your account",
-          bc_avatar(fallback = initials, alt = user$name)
-        ),
-        bc_dropdown_group(
-          user$name,
-          bc_dropdown_item(
-            user$email %||% "No email on file",
-            disabled = TRUE
+      if (!nzchar(request$get_header("x-ricochet-user") %||% "")) {
+        a(href = sign_in_url, class = "btn", "Sign in")
+      } else {
+        bc_dropdown_menu(
+          align = "end",
+          trigger = tags$button(
+            type = "button",
+            class = "rounded-full",
+            `aria-label` = "Your account",
+            bc_avatar(fallback = initials, alt = user$name)
           ),
-          bc_dropdown_item(paste("ID", user$sub), disabled = TRUE)
+          bc_dropdown_group(
+            user$name,
+            bc_dropdown_item(
+              user$email %||% "No email on file",
+              disabled = TRUE
+            ),
+            bc_dropdown_item(paste("ID", user$sub), disabled = TRUE)
+          )
         )
-      )
+      }
     ),
     tags$footer(
       class = "border-t py-2 text-center text-sm text-muted-foreground",
