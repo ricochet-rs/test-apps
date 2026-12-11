@@ -3,7 +3,7 @@ name = "marimo-high-dim-data"
 version = "0.1.0"
 description = "Explore selectable and styled tables."
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.15.3"
 dependencies = [
     "altair>=6.3.0",
     "marimo>=0.21.1",
