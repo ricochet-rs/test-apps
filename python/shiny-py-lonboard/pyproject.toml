@@ -10,6 +10,6 @@ dependencies = [
   "matplotlib>=3.11.2",
   "pyarrow>=26.0.1",
   "shiny>=1.9.0",
-  "shinywidgets>=0.7.2",
+  "shinywidgets>=0.8.2",
   "tzdata>=2026.3",
 ]

@@ -1398,7 +1398,7 @@ requires-dist = [
     { name = "matplotlib", specifier = ">=3.11.2" },
     { name = "pyarrow", specifier = ">=26.0.1" },
     { name = "shiny", specifier = ">=1.9.0" },
-    { name = "shinywidgets", specifier = ">=0.7.2" },
+    { name = "shinywidgets", specifier = ">=0.8.2" },
     { name = "tzdata", specifier = ">=2026.3" },
 ]
 
@@ -1419,18 +1419,19 @@ wheels = [
 
 [[package]]
 name = "shinywidgets"
-version = "0.8.2"
+version = "1.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anywidget" },
     { name = "ipywidgets" },
     { name = "jupyter-core" },
+    { name = "orjson" },
     { name = "python-dateutil" },
     { name = "shiny" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/8b/57/a436762caaba0c3a81358bfed8960f7fe13e6dd2cd970158ae01a1ef0c2c/shinywidgets-0.8.2.tar.gz", hash = "sha256:404307860a398c07854fc3cef018d0c628d036902d78e5f56643492e987e8f5d", size = 1911331, upload-time = "2026-10-15T21:38:50.139Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/1a/3c/15a6fc6f9ad011a82e298b11d2b369b6cc6532ddb315891da527ea1eea94/shinywidgets-1.0.0.tar.gz", hash = "sha256:4192954342a795cfa20eb7b290e40be97daf943b4f2eba0dcfc50c5a6664c7f8", size = 3280437, upload-time = "2026-12-08T01:02:28.586Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a7/d7/cd0942ef59505597ec7a079e6e45d6f7eab027ccefe4bb377380fd8f015e/shinywidgets-0.8.2-py3-none-any.whl", hash = "sha256:05bdeec6dbffcbc233e208d2abcb67e4cb86023614089d956c014f1424f09c17", size = 1819241, upload-time = "2026-10-15T21:38:48.545Z" },
+    { url = "https://files.pythonhosted.org/packages/5c/11/57e547af3d2d19e72a409847121c21ffb4ba77f392a3c7c287165fc9313f/shinywidgets-1.0.0-py3-none-any.whl", hash = "sha256:d57aa306bf34bd8c75584d742209f8ff1e103546ce93cd36b2c92fa010531096", size = 2906941, upload-time = "2026-12-08T01:02:26.733Z" },
 ]
 
 [[package]]
