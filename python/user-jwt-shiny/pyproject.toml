@@ -3,7 +3,7 @@ name = "user-jwt-shiny"
 version = "0.1.0"
 description = "Display the caller's verified identity."
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.15.3"
 dependencies = [
     "pyjwt[crypto]>=2.15.1",
     "shiny>=1.9.0",

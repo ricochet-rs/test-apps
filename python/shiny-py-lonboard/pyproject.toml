@@ -3,7 +3,7 @@ name = "shiny-py-lonboard"
 version = "0.1.1"
 description = "Explore King County house prices."
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.15.3"
 dependencies = [
   "geopandas>=1.2.1",
   "lonboard>=0.17.0",
