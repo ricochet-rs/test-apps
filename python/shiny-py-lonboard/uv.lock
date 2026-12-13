@@ -1398,7 +1398,7 @@ requires-dist = [
     { name = "matplotlib", specifier = ">=3.11.2" },
     { name = "pyarrow", specifier = ">=26.0.1" },
     { name = "shiny", specifier = ">=1.9.0" },
-    { name = "shinywidgets", specifier = ">=0.8.2" },
+    { name = "shinywidgets", specifier = ">=1.0.0" },
     { name = "tzdata", specifier = ">=2026.3" },
 ]
 
