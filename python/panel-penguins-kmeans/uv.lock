@@ -625,7 +625,7 @@ wheels = [
 
 [[package]]
 name = "panel"
-version = "1.10.0"
+version = "1.11.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "bokeh" },
@@ -636,7 +636,6 @@ dependencies = [
     { name = "narwhals" },
     { name = "nh3" },
     { name = "packaging" },
-    { name = "pandas" },
     { name = "panel-material-ui" },
     { name = "param" },
     { name = "pyviz-comms" },
@@ -644,9 +643,9 @@ dependencies = [
     { name = "tqdm" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ed/fc/5298a2bd42add8ef0deebef449bec09b8245a1d9cd750afe55d611245518/panel-1.10.0.tar.gz", hash = "sha256:ed4edce651ff08377e7927f53eccc425123a79db49afac0a7cae61436de61494", size = 22650960, upload-time = "2026-10-23T14:05:41.331Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/93/14/722d874af8fa0304064a36ad915b7bd6cbaba77aa292e85f7b1c1936973f/panel-1.11.2.tar.gz", hash = "sha256:0506200d1f8307e3cbdea1b226e36e5c1cd91ade7276142d0986e0d8f7af0afb", size = 23208939, upload-time = "2026-12-01T11:40:49.799Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1b/7c/6cc8758f4a38f597e2159a35a7940ed2d858028a85fe404010a97e745c84/panel-1.10.0-py3-none-any.whl", hash = "sha256:15c9f2bb58567a9e36a22396cb38776df77eb0cc52cd9a99cebb78424b0363c0", size = 20618587, upload-time = "2026-10-23T14:05:37.562Z" },
+    { url = "https://files.pythonhosted.org/packages/08/f0/872df865e26e41873bd41b3415eb4aa6d8214494947992379d79e94985a4/panel-1.11.2-py3-none-any.whl", hash = "sha256:70f85d87a99927beab7a844947462ce02dbe641cc0eafaced68e506e56b42bf5", size = 21193205, upload-time = "2026-12-01T11:40:46.781Z" },
 ]
 
 [[package]]
@@ -678,7 +677,7 @@ dependencies = [
 requires-dist = [
     { name = "altair", specifier = ">=6.4.0" },
     { name = "pandas", specifier = ">=3.1.2" },
-    { name = "panel", specifier = ">=1.10.0" },
+    { name = "panel", specifier = ">=1.11.2" },
     { name = "scikit-learn", specifier = ">=1.9.1" },
 ]
 
