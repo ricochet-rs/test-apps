@@ -625,7 +625,7 @@ wheels = [
 
 [[package]]
 name = "panel"
-version = "1.11.2"
+version = "1.12.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "bokeh" },
@@ -643,9 +643,9 @@ dependencies = [
     { name = "tqdm" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/93/14/722d874af8fa0304064a36ad915b7bd6cbaba77aa292e85f7b1c1936973f/panel-1.11.2.tar.gz", hash = "sha256:0506200d1f8307e3cbdea1b226e36e5c1cd91ade7276142d0986e0d8f7af0afb", size = 23208939, upload-time = "2026-12-01T11:40:49.799Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/72/e4/10eb0fcd5c3a729c10872a5864b96886772d39112bc85631018eebe2fb46/panel-1.12.0.tar.gz", hash = "sha256:8c6ca8abf84925ebf1e2380222571f3bd80982e319e2c66a819b318c7f26bedc", size = 28260344, upload-time = "2026-12-21T12:42:25.026Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/08/f0/872df865e26e41873bd41b3415eb4aa6d8214494947992379d79e94985a4/panel-1.11.2-py3-none-any.whl", hash = "sha256:70f85d87a99927beab7a844947462ce02dbe641cc0eafaced68e506e56b42bf5", size = 21193205, upload-time = "2026-12-01T11:40:46.781Z" },
+    { url = "https://files.pythonhosted.org/packages/a0/8c/7f4d2793898169eecab63d199f719f0b62fd383d39cceb32b88894e8eda5/panel-1.12.0-py3-none-any.whl", hash = "sha256:a35a1dd02da933fde36bc845fa4a456dc002867386df66233890087f2de1d4e1", size = 26241444, upload-time = "2026-12-21T12:42:20.258Z" },
 ]
 
 [[package]]
@@ -677,17 +677,17 @@ dependencies = [
 requires-dist = [
     { name = "altair", specifier = ">=6.4.0" },
     { name = "pandas", specifier = ">=3.1.2" },
-    { name = "panel", specifier = ">=1.11.2" },
+    { name = "panel", specifier = ">=1.12.0" },
     { name = "scikit-learn", specifier = ">=1.10.0" },
 ]
 
 [[package]]
 name = "param"
-version = "2.4.2"
+version = "2.6.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/17/fc/ec34c6fa440c9b5491ee1820874b8776489756820bba16d55b885d07655a/param-2.4.2.tar.gz", hash = "sha256:40ca94b72c97bf1998325738e002d589ce31a7cfb4cc56549f05daa6ccf98043", size = 225945, upload-time = "2026-09-03T11:02:01.717Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d6/92/36416fb3bd8fd53e1b7c05727cf57a1290d6534f27c72a16fd5ec344c281/param-2.6.0.tar.gz", hash = "sha256:23b36fa5ccf4fc65d6d8a4dfbb17e4ab240e4808f33ad3f80eed8602e3acb282", size = 369518, upload-time = "2026-12-21T10:46:52.079Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/35/94/ff5ad5b758c61c1b33755e02c3a653d1d41c36891329e76a8e6b6e69e8b1/param-2.4.2-py3-none-any.whl", hash = "sha256:56f56e991d11cdf9fa8248ca3b1c7d5badfd6b4da3b3886b764b95823d270b07", size = 155563, upload-time = "2026-09-03T11:02:00.069Z" },
+    { url = "https://files.pythonhosted.org/packages/8a/c0/3572ef5fccef4d2f5be9334174cf112bc23620b31e3bc11ee7d3e3586a76/param-2.6.0-py3-none-any.whl", hash = "sha256:57cb4d3134cee7f0d2c207ee9eb4bbfeef97a836dfbdd268b44fec75d9a81def", size = 216980, upload-time = "2026-12-21T10:46:50.547Z" },
 ]
 
 [[package]]
