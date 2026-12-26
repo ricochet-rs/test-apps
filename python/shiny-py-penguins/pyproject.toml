@@ -3,7 +3,7 @@ name = "shiny-py-penguins"
 version = "0.1.0"
 description = "Compare penguin bill lengths by species."
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.15.3"
 dependencies = [
     "palmerpenguins>=0.1.6",
     "plotnine>=0.15.9",
