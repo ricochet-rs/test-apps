@@ -3,7 +3,7 @@ name = "flask-hello"
 version = "0.1.0"
 description = "Serve greeting and health JSON."
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.15.3"
 dependencies = [
     "flask>=3.1.3",
 ]
