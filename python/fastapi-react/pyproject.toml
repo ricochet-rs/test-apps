@@ -1,0 +1,12 @@
+[project]
+name = "fastapi-react"
+version = "0.1.0"
+description = "Save a todo list in a session cookie."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.3",
+    "itsdangerous>=2.2.0",
+    "pyjwt[crypto]>=2.15.1",
+    "uvicorn>=0.41.0",
+]

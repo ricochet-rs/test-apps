@@ -1,0 +1,18 @@
+[content]
+id = "01MB1DYG82J3HPSDHD57B9WZPN"
+name = "FastAPI React"
+summary = "Save a todo list in a session cookie."
+entrypoint = "app.py"
+access_type = "external"
+content_type = "fast-api"
+exclude = ["frontend/**"]
+
+[language]
+name = "python"
+packages = "uv.lock"
+
+[serve]
+min_instances = 0
+max_instances = 5
+spawn_threshold = 80
+max_connections = 10

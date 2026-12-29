@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "rm -rf ../dist && bun build index.html --outdir ../dist --production && cp rabbit.svg ../dist/"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
