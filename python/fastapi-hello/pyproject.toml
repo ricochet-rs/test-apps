@@ -5,6 +5,6 @@ description = "Serve API docs and a health endpoint."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "fastapi>=0.169.1",
+    "fastapi>=0.170.9",
     "uvicorn>=0.58.0",
 ]
