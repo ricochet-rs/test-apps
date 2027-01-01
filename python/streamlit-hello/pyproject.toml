@@ -5,5 +5,5 @@ description = "Greet a user by name."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "streamlit>=1.54.0",
+    "streamlit>=1.69.0",
 ]
