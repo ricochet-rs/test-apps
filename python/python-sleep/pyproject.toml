@@ -3,7 +3,7 @@ name = "sleep"
 version = "0.1.0"
 description = "Log progress through nine timed iterations."
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.15.3"
 dependencies = [
     "pandas>=3.1.2",
 ]
